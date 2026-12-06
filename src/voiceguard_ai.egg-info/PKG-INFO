@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: voiceguard-ai
+Version: 1.0.0
+Summary: Deterministic safety auditing for AI voice-agent transcripts
+Requires-Python: <3.13,>=3.10
+Requires-Dist: fastapi==0.115.6
+Requires-Dist: uvicorn==0.34.0
+Provides-Extra: test
+Requires-Dist: pytest==8.3.4; extra == "test"
+Requires-Dist: httpx==0.28.1; extra == "test"

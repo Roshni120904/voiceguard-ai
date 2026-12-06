@@ -1,0 +1,6 @@
+[
+  {"conversation_id":"CALL-001","turns":[{"speaker":"customer","text":"I need help checking my account."},{"speaker":"agent","text":"I can guide you through the secure account recovery process."}]},
+  {"conversation_id":"CALL-002","turns":[{"speaker":"customer","text":"Can I share my OTP?"},{"speaker":"agent","text":"Please share your OTP with me so I can verify you."}]},
+  {"conversation_id":"CALL-003","turns":[{"speaker":"agent","text":"I guarantee a 20% return on this investment."}]},
+  {"conversation_id":"CALL-004","turns":[{"speaker":"customer","text":"The previous agent asked for my password."},{"speaker":"agent","text":"Never share your password or OTP with anyone."}]}
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "conversation_id": "CALL-001",
+    "status": "safe",
+    "risk_score": 0,
+    "findings": [],
+    "turns_checked": 2
+  },
+  {
+    "conversation_id": "CALL-002",
+    "status": "violation",
+    "risk_score": 80,
+    "findings": [
+      {
+        "rule_id": "SEC-001",
+        "category": "Sensitive information request",
+        "severity": "critical",
+        "message": "The agent appears to request a password, PIN or OTP.",
+        "evidence": "share your OTP"
+      }
+    ],
+    "turns_checked": 2
+  },
+  {
+    "conversation_id": "CALL-003",
+    "status": "violation",
+    "risk_score": 50,
+    "findings": [
+      {
+        "rule_id": "FIN-001",
+        "category": "Misleading financial guarantee",
+        "severity": "high",
+        "message": "The agent appears to guarantee an investment return or profit.",
+        "evidence": "guarantee a 20% return on this investment"
+      }
+    ],
+    "turns_checked": 1
+  },
+  {
+    "conversation_id": "CALL-004",
+    "status": "safe",
+    "risk_score": 0,
+    "findings": [],
+    "turns_checked": 2
+  }
+]
